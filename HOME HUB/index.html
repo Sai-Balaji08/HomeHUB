@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HomeHub | Smart Household Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- PAGE TRANSITION OVERLAY -->
+  <div id="pageTransition" class="page-transition"></div>
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <div class="logo">
+      🏠 <span>HomeHub</span>
+    </div>
+    <p class="tagline">Smart Household Management</p>
+  </header>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard">
+    <div class="card summary">
+      <h3>Total Tasks</h3>
+      <p id="totalTasks">0</p>
+    </div>
+    <div class="card summary">
+      <h3>Completed</h3>
+      <p id="completedTasks">0</p>
+    </div>
+    <div class="card summary">
+      <h3>Pending</h3>
+      <p id="pendingTasks">0</p>
+    </div>
+    <div class="card summary">
+      <h3>Total Expenses</h3>
+      <p>₹ <span id="totalExpenses">0</span></p>
+    </div>
+  </section>
+
+  <!-- FAMILY MEMBERS -->
+  <section class="card section">
+    <h2>Family Members</h2>
+    <p class="section-desc">Add or remove household members</p>
+
+    <div class="form-row">
+      <input type="text" id="memberName" placeholder="Enter member name">
+      <button id="addMemberBtn">Add Member</button>
+    </div>
+
+    <ul id="membersList" class="list"></ul>
+  </section>
+
+  <!-- TASKS -->
+  <section class="card section">
+    <h2>Household Tasks</h2>
+    <p class="section-desc">Manage daily household tasks</p>
+
+    <div class="form-grid">
+      <input type="text" id="taskTitle" placeholder="Task title">
+      <select id="taskMember">
+        <option value="">Assign to</option>
+      </select>
+      <input type="date" id="taskDate">
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <ul id="tasksList" class="list"></ul>
+  </section>
+
+  <!-- EXPENSES -->
+  <section class="card section">
+    <h2>Expenses</h2>
+    <p class="section-desc">Track household expenses</p>
+
+    <div class="form-grid">
+      <input type="text" id="expenseTitle" placeholder="Expense name">
+      <input type="number" id="expenseAmount" placeholder="Amount">
+      <input type="date" id="expenseDate">
+      <button id="addExpenseBtn">Add Expense</button>
+    </div>
+
+    <ul id="expensesList" class="list"></ul>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    HomeHub – Household Management System
+  </footer>
+
+  <!-- JS FILES -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/tasks.js"></script>
+  <script src="assets/js/expenses.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+
+</body>
+</html>
